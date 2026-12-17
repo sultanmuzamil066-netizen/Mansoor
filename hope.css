@@ -1,0 +1,122 @@
+
+
+*{
+    box-sizing:border-box;scroll-behavior:smooth
+}
+
+body{
+margin:0;font-family:sans-serif;
+color:var(--ink);background:linear-gradient(135deg,#dffbff,#b8eafa 48%,#e9f7ff);line-height:1.65;
+}
+.header{
+    background:url(img/11.jpg);
+    background-size: cover;
+    color:#fff;padding:42px 20px;text-align:center;
+}
+
+.navbar {
+width: 5%;
+height: 40px;   
+display: flex;
+justify-content: center;
+align-items: center;
+border-radius: 20px;
+background: rgba(255, 255, 255, 0.2) ;
+backdrop-filter: blur(10px);
+border: 1px solid  rgba(255, 255, 255, 0.5) ;
+
+transition: all ease-in-out 0.5s;
+
+}
+.navbar:hover{
+    box-shadow:inset 0px 0px 10px darkturquoise;
+    background: rgba(0, 0, 0, 0.692);
+}
+
+.nav-icon {
+position: relative;
+display: flex;
+align-items: center;
+justify-content: center;
+width: 45px;
+height: 45px;
+text-decoration: none;
+}
+
+.nav-icon img {
+width: 30px;
+height: 30px;
+object-fit: contain;
+
+
+}
+.nav-icon img:hover{
+    width: 40px;
+    box-shadow: 0px 0px 10px cornflowerblue;
+    border-radius: 20px;
+}
+
+
+
+/* in first name icon is not show*/
+.tooltip {
+position: absolute;
+bottom: -40px;
+left: 50%;
+transform: translateX(-50%) translateY(5px);
+
+background: #ffffff;
+color: #12344d;
+padding: 6px 12px;
+border-radius: 6px;
+
+font-size: 13px;
+white-space: nowrap;
+
+opacity: 0;
+visibility: hidden;
+transition: 0.3s ease;
+
+}
+
+/* show icon in when mouse */
+.nav-icon:hover .tooltip {
+opacity: 1;
+visibility: visible;
+transform: translateX(-50%) translateY(0);
+}
+
+.header h1{margin:0 0 8px;font-size:clamp(28px,5vw,44px);
+}
+
+.header p{margin:0;color:#d9faff}
+
+.nav{
+    position:sticky;top:0;z-index:10;display:flex;justify-content:center;
+    gap:10px;flex-wrap:wrap;
+    padding:12px;
+    background:rgba(3,42,75,.94);backdrop-filter:blur(10px),
+}
+.nav a{
+    color:#fff;text-decoration:none;padding:9px 15px;
+    border:1px solid rgba(255,255,255,.25);
+    border-radius:22px;
+    font-size:14px;
+    transition: all ease-in-out 0.5s;
+}
+.nav a:hover{
+    background:#16c7d5;color:#042e50;
+    box-shadow: 0px 0px 10px 4px #16c7d5;
+}
+
+
+footer{
+    text-align:center;
+    background:url(img/11.jpg);
+    color:#dffaff;
+    padding:25px 15px;
+    margin-top:40px;
+}
+
+
+@media(max-width:650px){.course{margin:18px 12px;padding:22px 17px}.grid{grid-template-columns:1fr}.course-top{align-items:flex-start}.course h2{font-size:22px}nav{gap:6px}nav a{font-size:12px;padding:8px 10px}}
