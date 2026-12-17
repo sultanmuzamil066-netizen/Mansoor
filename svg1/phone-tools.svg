@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Mobile repair tools">
+<rect x="12" y="25" width="58" height="91" rx="9" fill="#172033"/><rect x="19" y="36" width="44" height="66" rx="3" fill="#DBEAFE"/><circle cx="41" cy="109" r="3" fill="#94A3B8"/>
+<path d="M82 15l9 9-27 27-9-9z" fill="#F59E0B"/><path d="M79 18l9-9 12 12-9 9z" fill="#D97706"/>
+<path d="M91 53l12 12-28 28-12-12z" fill="#14B8A6"/><path d="M91 53l9-9 12 12-9 9z" fill="#0F766E"/>
+<circle cx="91" cy="93" r="15" fill="#E2E8F0"/><circle cx="91" cy="93" r="6" fill="#64748B"/>
+</svg>
