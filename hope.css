@@ -6,11 +6,13 @@
 
 body{
 margin:0;font-family:sans-serif;
-color:var(--ink);background:linear-gradient(135deg,#dffbff,#b8eafa 48%,#e9f7ff);line-height:1.65;
+background:#00d9e8;
+line-height:1.65;
 }
 .header{
     background:url(img/11.jpg);
     background-size: cover;
+    background-position: center;
     color:#fff;padding:42px 20px;text-align:center;
 }
 
@@ -24,9 +26,9 @@ border-radius: 20px;
 background: rgba(255, 255, 255, 0.2) ;
 backdrop-filter: blur(10px);
 border: 1px solid  rgba(255, 255, 255, 0.5) ;
-
 transition: all ease-in-out 0.5s;
-
+position: fixed;
+z-index: 1000;
 }
 .navbar:hover{
     box-shadow:inset 0px 0px 10px darkturquoise;
@@ -92,7 +94,11 @@ transform: translateX(-50%) translateY(0);
 .header p{margin:0;color:#d9faff}
 
 .nav{
-    position:sticky;top:0;z-index:10;display:flex;justify-content:center;
+    position:sticky;
+    top:0;
+    z-index:10;
+    display:flex;
+    justify-content:center;
     gap:10px;flex-wrap:wrap;
     padding:12px;
     background:rgba(3,42,75,.94);backdrop-filter:blur(10px),
@@ -110,13 +116,167 @@ transform: translateX(-50%) translateY(0);
 }
 
 
+.Mobile{
+    
+    background: url(img/آموزیش\ موبایل.png);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: auto;
+    margin-top: -65px;
+    padding-top: 30px;
+    padding-bottom: 5px;
+    margin-bottom: 35px;
+    
+}
+
+.Graphic{
+    background: url(img/گرافیک\ دیزاین\ \ \(1\).jpg);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: auto;
+    margin-top: -60px;
+    padding-bottom: 30px;
+    padding-top: 5px;
+
+}
+
+.WebDesign{
+      background: url(img/وبسایت.png);
+    background-size: cover;
+    
+    width: 100%;
+    height: auto;
+    margin-top: -65px;
+    padding-top: 5px;
+    padding-bottom: 15px;
+
+}
+
+
+.course-section {
+    width: 70%;
+    margin: 50px auto;
+    padding: 50px;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 25px;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 20px rgba(0,180,220,0.15);
+    transition: 0.4s;
+
+  
+    
+}
+
+.course-section:hover {
+    transform: translateY(-8px);
+    border-color: #00d9e8;
+    box-shadow: 0 0 25px rgba(0,217,232,0.3);
+    background: rgba(0, 0, 0, 0.8);
+    
+}
+
+.course-number {
+    color: #16c7d5;
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.course-content h2 {
+    font-size: 28px;
+    margin: 15px 0;
+    color: #16c7d5;
+}
+
+.course-content h3 {
+    margin: 25px 0 12px;
+    color:#16c7d5;
+}
+
+.course-content p {
+    line-height: 1.9;
+    color: white;
+    text-shadow: 0px 0px 10px black;
+    font-weight: bold;
+    font-size: large;
+}
+
+.course-content ul {
+    padding-left: 25px;
+    line-height: 2.2;
+}
+
+.course-content li {
+    color: #d9faff;
+    text-shadow:0px 0px 10px white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
 footer{
     text-align:center;
     background:url(img/11.jpg);
     color:#dffaff;
     padding:25px 15px;
-    margin-top:40px;
+    margin-top:0px;
+    background-size: cover;
+    background-position: center;
+    color: #042e50;
+
 }
 
 
-@media(max-width:650px){.course{margin:18px 12px;padding:22px 17px}.grid{grid-template-columns:1fr}.course-top{align-items:flex-start}.course h2{font-size:22px}nav{gap:6px}nav a{font-size:12px;padding:8px 10px}}
+@media (max-width: 760px) {
+    .Mobile{
+        
+     margin-top: auto;
+        
+    } 
+    .courses-header h1 {
+        font-size: 24px;
+
+    }
+
+    .course-section {
+        width: 92%;
+        padding: 25px 20px;
+        margin: 50px auto;
+        backdrop-filter: blur(0px);
+
+       
+    }
+
+    .course-content h2 {
+        font-size: 21px;
+    }
+
+    .course-number {
+        font-size: 35px;
+    }
+}
+
+
+
+
+
+@media(max-width:650px){
+.navbar{
+    width: 20%;
+    margin-top: 0px;
+    bottom: 5px;
+}
+.course{margin:18px 12px;
+    padding:22px 17px}
+.grid{grid-template-columns:1fr}
+
+.course-top{align-items:flex-start}
+
+.course h2{font-size:22px}
+
+nav{gap:6px}
+
+nav a{font-size:12px;padding:8px 10px}
+
+}
