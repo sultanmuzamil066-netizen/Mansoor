@@ -17,38 +17,46 @@
 <header class="header-one">
     
     <!-- for navbar or menu -->
-   <nav class="navbar">
-<a href="#" class="nav-icon">
-<img src="svg/home_white.svg" alt="Home">
-<span class="tooltip">Home</span>
-</a>
-<a href="#Courses-h1" class="nav-icon" id="cou">
-<img src="svg/courses_white.svg" alt="Courses"
->
-<span class="tooltip">Courses</span>
-</a>
+      <nav class="navbar">
 
-<a href="#about" class="nav-icon">
-<img src="svg/about_us_white-1.svg" alt="About Us">
-<span class="tooltip">About Us</span>
-</a>
+    <button class="menu-toggle" id="menuToggle"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
 
+    <div class="nav-links" id="navLinks">
 
+        <a href="#Homepage" class="nav-icon">
+            <img src="svg/home_white.svg" alt="Home">
+            <span class="tooltip">Home</span>
+        </a>
 
-<a href="#activities" class="nav-icon">
-<img src="svg/activities_white.svg" alt="Activities">
-<span class="tooltip">Activities</span>
+        <a href="#Courses-h1" class="nav-icon">
+            <img src="svg/courses_white.svg" alt="Courses">
+            <span class="tooltip">Courses</span>
+        </a>
 
-</a>
+        <a href="#about" class="nav-icon">
+            <img src="svg/about_us_white-1.svg" alt="About Us">
+            <span class="tooltip">About Us</span>
+        </a>
 
-<a href="#contact" class="nav-icon">
-<img src="svg/contact_us_white.svg" alt="Contact Us">
-<span class="tooltip">Contact Us</span>
-</a>
+        <a href="#activities" class="nav-icon">
+            <img src="svg/activities_white.svg" alt="Activities">
+            <span class="tooltip">Activities</span>
+        </a>
 
+        <a href="#contact" class="nav-icon">
+            <img src="svg/contact_us_white.svg" alt="Contact Us">
+            <span class="tooltip">Contact Us</span>
+        </a>
+
+    </div>
 </nav>
-
- 
    
  </header> <!-- end of header -->
  
@@ -295,7 +303,25 @@
 
     </div>
 </section>
+ <script>
+const menuToggle = document.getElementById("menuToggle");
+const navbar = document.querySelector(".navbar");
+const navLinks = document.querySelectorAll(".nav-links a");
 
- 
+menuToggle.addEventListener("click", function () {
+    navbar.classList.toggle("open");
+
+    const isOpen = navbar.classList.contains("open");
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+});
+
+navLinks.forEach(link => {
+    link.addEventListener("click", function () {
+        navbar.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+    });
+});
+</script>
 </body>
 </html>

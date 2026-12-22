@@ -67,6 +67,8 @@ body{
    
 }
 
+
+
 /* this section is for Navbar */
 .navbar {
 width: 30%;
@@ -74,18 +76,15 @@ height: 40px;
 display: flex;
 justify-content: center;
 align-items: center;
-gap: 30px;
 border-radius: 20px;
 background: rgba(255, 255, 255, 0.2) ;
 backdrop-filter: blur(10px);
 border: 1px solid  rgba(255, 255, 255, 0.5) ;
-margin-top: -63px;
 transition: all ease-in-out 0.5s;
-margin-right: 20px;
 position: fixed;
 z-index: 1000;
-
-
+margin-top: -60px;
+margin-right: 20px;
 }
 .navbar:hover{
     box-shadow:inset 0px 0px 10px darkturquoise;
@@ -100,6 +99,7 @@ justify-content: center;
 width: 45px;
 height: 45px;
 text-decoration: none;
+margin-right: 10px;
 }
 
 .nav-icon img {
@@ -115,8 +115,6 @@ object-fit: contain;
     border-radius: 20px;
 }
 
-
-
 /* in first name icon is not show*/
 .tooltip {
 position: absolute;
@@ -125,7 +123,7 @@ left: 50%;
 transform: translateX(-50%) translateY(5px);
 
 background: #ffffff;
-color: #12344d;
+color: black;
 padding: 6px 12px;
 border-radius: 6px;
 
@@ -144,21 +142,59 @@ opacity: 1;
 visibility: visible;
 transform: translateX(-50%) translateY(0);
 }
-#cou{
-    margin-top: 10px;
-  
+
+.header h1{margin:0 0 8px;font-size:clamp(28px,5vw,44px);
+}
+
+.header p{margin:0;color:#d9faff}
+
+.nav{
+    position:sticky;
+    top:0;
+    z-index:10;
+    display:flex;
+    justify-content:center;
+    gap:10px;flex-wrap:wrap;
+    padding:12px;
+    background:rgba(3,42,75,.94);backdrop-filter:blur(10px),
+}
+.nav a{
+    color:black;
+    text-decoration:none;padding:9px 15px;
+    border:1px solid rgba(255,255,255,.25);
+    border-radius:22px;
+    font-size:14px;
+    transition: all ease-in-out 0.5s;
+}
+.nav a:hover{
+    background:#16c7d5;color:black;
+    box-shadow: 0px 0px 10px 4px #16c7d5;
 }
 
 
 
+/* Desktop */
+.menu-toggle {
+    display: none;
+    cursor: pointer;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+
+
+
+/* tis div is for Name of page */
 .prenat-NgI{
     display: flex;
     justify-content: center;
     margin-top: -60px;
     
 }
-
-/* tis div is for Name of page */
 .name-page{
     width: 45%;
     height: 45%;
@@ -667,7 +703,17 @@ transform: translateX(-50%) translateY(0);
     color: #003044;
 }
 
+/* Desktop */
+.menu-toggle {
+    display: none;
+    cursor: pointer;
+}
 
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
 
 /* respansiv of mopile*/
  @media (min-width:320px) and (max-width:760px){
@@ -694,22 +740,84 @@ transform: translateX(-50%) translateY(0);
     margin-top: 5px;
     
 }
-
-.navbar{
-   position: fixed;
-   bottom: 0;
-   left: 0;
-   z-index: 1000;
-   width: 100%;
-   height: 45px;
-   background: rgba(0, 0, 0, 0.76);
-   box-shadow:inset 0px 0px 10px cornflowerblue;
-   border-radius: 0px 0px 0px 0px;
-   margin-left: 0px;
-    
+ 
+.navbar {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    left: auto;
+    bottom: auto;
+    width: auto;
+    height: auto;
+    margin: 0;
+    padding: 8px;
+    background: transparent;
+    box-shadow: none;
+    z-index: 2000;
+    border-radius: 12px;
 }
 
+.menu-toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    width: 35px;
+    height: 35px;
+    padding: 9px;
+    background: #00cfff;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 10px;
 
+}
+
+.menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background: white;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.nav-links {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    position: absolute;
+    top: 55px;
+    right: 0;
+    width: 180px;
+    padding: 20px;
+    background: rgba(0, 15, 35, 0.95);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 15px;
+    box-shadow: 0 0 15px cornflowerblue;
+}
+
+.navbar.open .nav-links {
+    display: flex;
+}
+
+.nav-links .nav-icon {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    text-decoration: none;
+}
+
+.nav-links .nav-icon img {
+    width: 23px;
+}
+
+.nav-links .tooltip {
+    display: inline;
+    position: static;
+    opacity: 1;
+    color: white;
+}
 
 
 .prenat-NgI{
@@ -824,6 +932,8 @@ transform: translateX(-50%) translateY(0);
 }
 #Courses-h1{
   font-size: 20px;
+  text-align: start;
+  padding-left: 20px;
   
 }
 .parent-part{
@@ -878,7 +988,7 @@ transform: translateX(-50%) translateY(0);
     margin-top: -2px;}
      
     .about-heading h2{
-        margin-top: -40px;
+        margin-top: 10px;
      }
     .about-box{
        flex-direction: column-reverse;
@@ -910,7 +1020,7 @@ transform: translateX(-50%) translateY(0);
     margin-left: 35px;
 }
 .activities-heading{
-    margin-top: -40px;
+    margin-top: 10px;
     font-size: 15px;
 }
 
@@ -919,7 +1029,7 @@ transform: translateX(-50%) translateY(0);
     margin-top:-20px ;
 }
 .contact-heading{
-    margin-top: -35px;
+    margin-top: 10px;
 }
 .contact-box{
     flex-direction: column;
@@ -961,8 +1071,8 @@ transform: translateX(-50%) translateY(0);
     
 .navbar{
    width: 40%;
-   gap: 5px;
-   margin-right: 5px;
+   gap: 3px;
+   margin-right: 10px;
 }
 .navbar a{
     width: 20%;
